@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ricky Sebayang Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;900&family=Exo+2:wght@300;400;500;600;700&family=Audiowide&display=swap" rel="stylesheet">
+    <link href="tooplate-neural-style.css" rel="stylesheet">
+</head>
+<body>
+    <canvas id="neural-bg"></canvas>
+
+    <!-- Navbar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo-container">
+                <svg class="logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Neural Network Logo -->
+                    <circle cx="50" cy="20" r="8" fill="none" stroke="#00ffff" stroke-width="2"/>
+                    <circle cx="25" cy="50" r="8" fill="none" stroke="#ff00ff" stroke-width="2"/>
+                    <circle cx="75" cy="50" r="8" fill="none" stroke="#ff00ff" stroke-width="2"/>
+                    <circle cx="50" cy="80" r="8" fill="none" stroke="#ffff00" stroke-width="2"/>
+                    <line x1="50" y1="28" x2="25" y2="42" stroke="#00ffff" stroke-width="1" opacity="0.6"/>
+                    <line x1="50" y1="28" x2="75" y2="42" stroke="#00ffff" stroke-width="1" opacity="0.6"/>
+                    <line x1="25" y1="58" x2="50" y2="72" stroke="#ff00ff" stroke-width="1" opacity="0.6"/>
+                    <line x1="75" y1="58" x2="50" y2="72" stroke="#ff00ff" stroke-width="1" opacity="0.6"/>
+                    <circle cx="50" cy="50" r="5" fill="#00ffff"/>
+                    <line x1="50" y1="28" x2="50" y2="45" stroke="#00ffff" stroke-width="1" opacity="0.6"/>
+                    <line x1="50" y1="55" x2="50" y2="72" stroke="#ffff00" stroke-width="1" opacity="0.6"/>
+                    <line x1="33" y1="50" x2="45" y2="50" stroke="#ff00ff" stroke-width="1" opacity="0.6"/>
+                    <line x1="55" y1="50" x2="67" y2="50" stroke="#ff00ff" stroke-width="1" opacity="0.6"/>
+                </svg>
+                <span class="logo-text">RICKY SEBAYANG</span>
+            </a>
+            <div class="mobile-menu-toggle" id="mobile-toggle">
+                <span></span><span></span><span></span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#home">HOME</a></li>
+                    <li><a href="#about">TENTANG</a></li>
+                    <li><a href="#projects">PROJECTS</a></li>
+                    <li><a href="#skills">SKILLS</a></li>
+                    <li><a href="#contact">CONTACT</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="glitch" data-text="RICKY SEBAYANG">RICKY SEBAYANG</h1>
+            <p class="subtitle">Web Developer & Digital Architect</p>
+        </div>
+        <a href="#about" class="scroll-btn">
+            <div class="scroll-btn-inner">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M7 13l5 5 5-5M7 6l5 5 5-5"/>
+                </svg>
+            </div>
+        </a>
+    </section>
+
+    <!-- About Me -->
+    <section id="about" class="fade-in">
+        <h2 class="section-title">TENTANG SAYA</h2>
+        <div class="about-container">
+            <div class="about-image">
+                <div class="profile-img-wrapper">
+                    <div class="profile-img"><span>AI</span></div>
+                </div>
+            </div>
+            <div class="about-content">
+                <h3>Menciptakan Pengalaman Digital</h3>
+                <p>Saya seorang pengembang web yang bersemangat dalam menciptakan pengalaman digital mutakhir
+                yang menggabungkan seni dan teknologi. Fokus saya pada pembuatan antarmuka terinspirasi jaringan neural.</p>
+                <p>Dengan pengalaman lebih dari 5 tahun, saya telah menguasai seni mengubah ide kompleks menjadi aplikasi web yang intuitif dan menawan. Keahlian saya mencakup desain responsif, animasi, dan WebGL.</p>
+
+                <h4>Detail Pribadi</h4>
+                <div class="personal-details">
+                    <div class="detail-item"><span>Makanan Kesukaan: Pizza, Cokelat</span></div>
+                    <div class="detail-item"><span>Hobi: Coding, Gaming, Membaca Blog Teknologi, Bersepeda</span></div>
+                    <div class="detail-item"><span>Cita-cita: Menjadi Full-stack AI Engineer</span></div>
+                    <div class="detail-item"><span>Status: Belum Menikah</span></div>
+                    <div class="detail-item"><span>Hobi Kedepannya: Belajar Produksi Musik, Animasi 3D</span></div>
+                    <div class="detail-item"><span>Ingin Belajar: Machine Learning, Blockchain, WebGL Lanjutan</span></div>
+                </div>
+
+                <div class="about-stats">
+                    <div class="stat-card"><div class="stat-number">50+</div><div class="stat-label">Projects</div></div>
+                    <div class="stat-card"><div class="stat-number">5+</div><div class="stat-label">Years Exp</div></div>
+                    <div class="stat-card"><div class="stat-number">30+</div><div class="stat-label">Clients</div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="fade-in">
+        <h2 class="section-title">PROJECTS</h2>
+        <div class="projects-grid">
+            <div class="glass-card project-card">
+                <h3 style="color: var(--primary);">AI Dashboard</h3>
+                <p style="color: var(--text-secondary);">Real-time analytics dengan visualisasi jaringan neural dan prediksi</p>
+            </div>
+            <div class="glass-card project-card">
+                <h3 style="color: var(--secondary);">Quantum UI</h3>
+                <p style="color: var(--text-secondary);">Sistem antarmuka eksperimental terinspirasi prinsip komputasi kuantum</p>
+            </div>
+            <div class="glass-card project-card">
+                <h3 style="color: var(--accent);">Cyber Portal</h3>
+                <p style="color: var(--text-secondary);">Pengalaman web imersif dengan efek WebGL dan Three.js</p>
+            </div>
+            <div class="glass-card project-card">
+                <h3 style="color: var(--primary);">Data Stream</h3>
+                <p style="color: var(--text-secondary);">Platform visualisasi data real-time</p>
+            </div>
+            <div class="glass-card project-card">
+                <h3 style="color: var(--secondary);">Neon Grid</h3>
+                <p style="color: var(--text-secondary);">Sistem desain cyberpunk dengan komponen glowing</p>
+            </div>
+            <div class="glass-card project-card">
+                <h3 style="color: var(--accent);">Matrix View</h3>
+                <p style="color: var(--text-secondary);">Alat eksplorasi data 3D dengan dukungan VR</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="fade-in">
+        <h2 class="section-title">SKILLS</h2>
+        <div class="skills-container">
+            <div class="skill-node"><span>HTML5</span></div>
+            <div class="skill-node"><span>CSS3</span></div>
+            <div class="skill-node"><span>JavaScript</span></div>
+            <div class="skill-node"><span>React</span></div>
+            <div class="skill-node"><span>WebGL</span></div>
+            <div class="skill-node"><span>Three.js</span></div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="fade-in">
+        <h2 class="section-title">CONTACT</h2>
+        <form class="contact-form glass-card">
+            <div class="form-group"><input type="text" placeholder="Nama Anda" required></div>
+            <div class="form-group"><input type="email" placeholder="Email Anda" required></div>
+            <div class="form-group"><textarea rows="5" placeholder="Pesan Anda" required></textarea></div>
+            <button type="submit" class="neural-btn">KIRIM PESAN</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">Tentang</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="#">Web Design</a></li>
+                    <li><a href="#">UI/UX Development</a></li>
+                    <li><a href="#">Frontend Development</a></li>
+                    <li><a href="#">Consultation</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Connect</h3>
+                <p style="color: var(--text-secondary); margin-bottom: 10px;">Mari kita ciptakan sesuatu yang menakjubkan</p>
+                <div class="social-links">
+                    <!-- Social icons here -->
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2048 Ricky Sebayang Portfolio. All rights reserved. Provided by <a href="https://www.tooplate.com" rel="nofollow noopener">Tooplate</a></p>
+        </div>
+    </footer>
+
+<script src="tooplate-neural-scripts.js"></script>
+</body>
+</html>
